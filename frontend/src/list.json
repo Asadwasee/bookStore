@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Python Basics",
+        "title": "Learn Python step by step with practical examples and coding exercises",
+        "price": 550,
+        "category": "Programming",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 2,
+        "name": "JavaScript Essentials",
+        "title": "Master the language of the web with modern syntax and project based learning",
+        "price": 620,
+        "category": "Programming",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Data Science 101",
+        "title": "Introduction to data science concepts including statistics visualization and analysis",
+        "price": 800,
+        "category": "Data",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Machine Learning",
+        "title": "Understand algorithms and concepts used in supervised and unsupervised machine learning",
+        "price": 950,
+        "category": "AI",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 5,
+        "name": "React Guide",
+        "title": "Frontend development with React hooks components and modern user interface design",
+        "price": 700,
+        "category": "Web",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Node.js in Action",
+        "title": "Backend development with Node building scalable APIs and handling server side logic",
+        "price": 750,
+        "category": "Free",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Deep Learning",
+        "title": "Neural networks explained with concepts covering CNN RNN and advanced architectures",
+        "price": 1100,
+        "category": "AI",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Database Systems",
+        "title": "SQL and NoSQL fundamentals including relational models queries and modern databases",
+        "price": 600,
+        "category": "Database",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 9,
+        "name": "HTML & CSS",
+        "title": "Design modern web pages using HTML CSS with layouts responsive styles and animations",
+        "price": 400,
+        "category": "Free",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 10,
+        "name": "C++ Programming",
+        "title": "Object oriented concepts explained with C++ classes inheritance polymorphism and templates",
+        "price": 500,
+        "category": "Programming",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Artificial Intelligence",
+        "title": "From basics to advanced covering search algorithms expert systems and intelligent agents",
+        "price": 1200,
+        "category": "Free",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Cloud Computing",
+        "title": "AWS Azure and GCP basics including cloud storage networking security and deployments",
+        "price": 900,
+        "category": "Free",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+    }
+]
