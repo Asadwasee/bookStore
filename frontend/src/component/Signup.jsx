@@ -1,6 +1,9 @@
 import { useForm } from "react-hook-form";
-import { Link } from "react-router-dom";
+import { Link, Navigate, useNavigate } from "react-router-dom";
 import Login from "./Login";
+import axios from "axios";
+import toast from "react-hot-toast";
+
 
 function Signup() {
   const {
@@ -8,9 +11,27 @@ function Signup() {
     handleSubmit,
     formState: { errors },
   } = useForm();
+    const navigate = useNavigate(); 
 
-  const onSubmit = (data) => {
-    console.log("Form Data:", data);
+  const onSubmit = async(data) => {
+    const  userInfo = {
+      fullname : data.fullname,
+      email : data.email,
+      password : data.password
+    
+    }
+    await axios.post('http://localhost:4001/user/signup', userInfo)
+    .then((res) => {
+      console.log(res.data)
+    if(res.data){
+      toast.success("User created successfully")
+    }
+    localStorage.setItem("Users", JSON.stringify(res.data.user));
+    navigate("/");
+  }).catch((err) => {
+    console.log(err)
+    toast.error("Error: "+ err.response.data.message);
+  })
   };
   return (
     <div className="flex items-center justify-center h-screen bor">
@@ -37,10 +58,10 @@ function Signup() {
               type="text"
               placeholder="Enter Name"
               className="w-80 px-3 py-2 border-gray-400 border rounded-md outline-none"
-              {...register("name", { required: true })}
+              {...register("fullname", { required: true })}
             />
             <br />
-            {errors.name && (
+            {errors.fullname && (
               <span className="text-red-500">Name is required</span>
             )}
           </div>
